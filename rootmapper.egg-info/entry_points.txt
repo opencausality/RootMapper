@@ -1,0 +1,2 @@
+[console_scripts]
+rootmapper = rootmapper.cli:app
