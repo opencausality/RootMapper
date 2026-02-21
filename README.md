@@ -63,7 +63,7 @@ Fix: payments (highest         │
 ## 🚀 Quick Start
 
 ```bash
-git clone https://github.com/your-username/rootmapper.git
+git clone [https://github.com/your-username/rootmapper.git](https://github.com/opencausality/RootMapper.git)
 cd rootmapper
 pip install -e ".[dev]"
 cp .env.example .env    # Configure LLM provider (default: Ollama)
